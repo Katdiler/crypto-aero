@@ -31,8 +31,8 @@ const config: Config = {
           "50%": { transform: "translateY(-30px) translateX(15px)" },
         },
         shine: {
-          "0%,100%": { opacity: 0.6 },
-          "50%": { opacity: 1 },
+          "0%,100%": { opacity: "0.6" },
+          "50%": { opacity: "1" },
         },
       },
     },
